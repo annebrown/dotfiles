@@ -242,6 +242,13 @@ alias codenc="gonc && code ."
 alias ncserver="gonc && pnpm dev"
 alias ncservernocache="DISABLE_CONTENT_WATCH=true ncserver"
 #-------------------------------------------------------------------------------
+# Nuxt Studio - Prod-Modifiable CMS Client - NS
+#-------------------------------------------------------------------------------
+alias gons="cd $PROD_PATH/nuxt-studio/nuxt-studio"
+alias codens="gons && code ."
+alias nsserver="gons && pnpm dev"
+alias nsservernocache="DISABLE_CONTENT_WATCH=true ncserver"
+#-------------------------------------------------------------------------------
 # docs-priv - Headless CMS - PRIV
 #-------------------------------------------------------------------------------
 alias gopriv="cd $PROD_PATH/docs-priv/docs-priv"
