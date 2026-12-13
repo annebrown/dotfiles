@@ -229,11 +229,11 @@ alias codem="gom && code ."
 alias mserver="gom && pnpm dev"
 alias gservernocache="DISABLE_CONTENT_WATCH=true gserver"
 #-------------------------------------------------------------------------------
-# navi-tools - N
+# docs-nat - Notes about Nature - NAT
 #-------------------------------------------------------------------------------
-alias gon="cd $TEST_PATH/navi-tools/navi-tools"
-alias coden="gon && code ."
-alias nserver="gon && pnpm dev"
+alias gonat="cd $PROD_PATH/docs-nat/docs-nat"
+alias codenat="gonat && code ."
+alias natserver="gonat && pnpm dev"
 #-------------------------------------------------------------------------------
 # Nuxt CMS Client - Template - NC
 #-------------------------------------------------------------------------------
