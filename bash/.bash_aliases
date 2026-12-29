@@ -97,8 +97,9 @@ alias activate-venv="source .venv/bin/activate"
 # Development
 #-------------------------------------------------------------------------------
 # Nuxt Big Reset
-alias nuxtbr="rm -rf node_modules .nuxt .output pnpm-lock.yaml && pnpm store prune"
-alias nuxtbfr="rm -rf node_modules .nuxt .output pnpm-lock.yaml && pnpm store prune && pnpm i && pnpm dev"
+alias nuxtbr="rm -rf node_modules .nuxt .output pnpm-lock.yaml pnpm-workspace.yaml && pnpm store prune && pnpm i"
+alias nuxtbrc="rm -rf node_modules .nuxt .output pnpm-lock.yaml pnpm-workspace.yaml && pnpm store prune && pnpm i && pnpm exec nuxi prepare" # Use for changes to /content and studio sites
+
 # Nuxt Big Reset - Monorepo App
 alias nuxtbr-mono="rm -rf node_modules .nuxt .output ../../pnpm-lock.yaml"
 alias nuxtbfr-mono="rm -rf node_modules .nuxt .output ../../pnpm-lock.yaml && pnpm store prune && pnpm i && pnpm dev"
@@ -193,6 +194,12 @@ alias gof="cd $MODS_PATH/nuxt3-fleet-pub/"
 alias codef="gof && code ."
 alias rmf="rm -rf node_modules/'@annebrown.ca' node_modules/nuxt3-fleet-pub"
 #-------------------------------------------------------------------------------
+# fotg - Friends of the Grove (Community Website) - FOTG
+#-------------------------------------------------------------------------------
+alias gofotg="cd $PROD_PATH/fotg/fotg"
+alias codefotg="gofotg && code ."
+alias fotgserver="gofotg && pnpm dev"
+#-------------------------------------------------------------------------------
 # gamma - Devy Platform - G
 #-------------------------------------------------------------------------------
 alias gog="cd $PROD_PATH/gamma/gamma"
@@ -244,7 +251,7 @@ alias ncservernocache="DISABLE_CONTENT_WATCH=true ncserver"
 #-------------------------------------------------------------------------------
 # Nuxt Studio - Prod-Modifiable CMS Client - NS
 #-------------------------------------------------------------------------------
-alias gons="cd $PROD_PATH/nuxt-studio/nuxt-studio"
+alias gons="cd $PROD_PATH/ns/ns"
 alias codens="gons && code ."
 alias nsserver="gons && pnpm dev"
 alias nsservernocache="DISABLE_CONTENT_WATCH=true ncserver"
@@ -272,7 +279,7 @@ alias gokpub="cd $PROD_PATH/kevin/kevin/apps/docs-pub"
 alias codekpub="codek" # Kevin Monorepo
 alias kpubserver="gokpub && pnpm dev"
 #-------------------------------------------------------------------------------
-# refactor - Refactor STGA - RS
+# refactor-stga - Refactor STGA - RS
 #-------------------------------------------------------------------------------
 alias gors="cd $PROD_PATH/refactor-stga/refactor-stga"
 alias coders="gors && code ."
